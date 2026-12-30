@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CloudFlow — Pricing Plans</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand" aria-label="CloudFlow Home">
+        <span class="brand-mark" aria-hidden="true">CF</span>
+        <span class="brand-name">CloudFlow</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#pricing">Pricing</a>
+        <a href="#compare">Compare</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <select id="currency-select" class="currency-select" aria-label="Select currency">
+          <option value="USD">USD ($)</option>
+          <option value="INR">INR (₹)</option>
+          <option value="EUR">EUR (€)</option>
+        </select>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle dark mode"
+        >
+          <span id="theme-icon" aria-hidden="true">☾</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-btn"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Pricing Plans</span>
+          <h1>Simple, transparent pricing</h1>
+          <p class="subtitle">
+            Choose the plan that fits your team today. Upgrade, downgrade, or cancel anytime.
+          </p>
+
+          <!-- Billing Cycle Toggle -->
+          <div class="billing-toggle" role="group" aria-label="Billing cycle">
+            <span class="toggle-label is-active" id="label-monthly">Monthly</span>
+            <button
+              type="button"
+              class="toggle-switch"
+              id="billing-switch"
+              role="switch"
+              aria-checked="false"
+              aria-label="Toggle yearly billing"
+            >
+              <span class="toggle-thumb"></span>
+            </button>
+            <span class="toggle-label" id="label-yearly">
+              Yearly
+              <span class="save-badge">Save 20%</span>
+            </span>
+          </div>
+        </header>
+
+        <!-- Pricing Cards Grid -->
+        <div class="pricing-grid" aria-label="Subscription plans">
+          <!-- Starter Plan -->
+          <article class="pricing-card">
+            <div class="card-header">
+              <h2 class="plan-name">Starter</h2>
+              <p class="plan-desc">Perfect for individuals and small personal projects.</p>
+            </div>
+
+            <div class="price-block">
+              <div class="price-row">
+                <span class="currency">$</span>
+                <span class="price-amount" data-monthly="15" data-yearly="12">15</span>
+                <span class="price-period">/mo</span>
+              </div>
+              <p class="billing-note">Billed monthly</p>
+            </div>
+
+            <button type="button" class="cta-btn cta-secondary" data-plan="Starter">
+              Get Started
+            </button>
+
+            <ul class="feature-list">
+              <li><span class="check" aria-hidden="true"></span>Up to 3 active projects</li>
+              <li><span class="check" aria-hidden="true"></span>10 GB cloud storage</li>
+              <li><span class="check" aria-hidden="true"></span>Basic analytics dashboard</li>
+              <li><span class="check" aria-hidden="true"></span>Community forum support</li>
+              <li><span class="check" aria-hidden="true"></span>Standard SSL security</li>
+            </ul>
+          </article>
+
+          <!-- Pro Plan (Popular) -->
+          <article class="pricing-card is-featured">
+            <div class="ribbon ribbon-popular" aria-label="Most Popular plan">Most Popular</div>
+
+            <div class="card-header">
+              <h2 class="plan-name">Pro</h2>
+              <p class="plan-desc">Best for growing teams shipping products faster.</p>
+            </div>
+
+            <div class="price-block">
+              <div class="price-row">
+                <span class="currency">$</span>
+                <span class="price-amount" data-monthly="39" data-yearly="31">39</span>
+                <span class="price-period">/mo</span>
+              </div>
+              <p class="billing-note">Billed monthly</p>
+            </div>
+
+            <button type="button" class="cta-btn cta-primary" data-plan="Pro">
+              Start Free Trial
+            </button>
+
+            <ul class="feature-list">
+              <li><span class="check" aria-hidden="true"></span>Unlimited active projects</li>
+              <li><span class="check" aria-hidden="true"></span>100 GB cloud storage</li>
+              <li><span class="check" aria-hidden="true"></span>Advanced analytics &amp; exports</li>
+              <li><span class="check" aria-hidden="true"></span>Priority email &amp; chat support</li>
+              <li><span class="check" aria-hidden="true"></span>Custom domains &amp; team roles</li>
+            </ul>
+          </article>
+
+          <!-- Team Plan (Best Value) -->
+          <article class="pricing-card is-best-value">
+            <div class="ribbon ribbon-value" aria-label="Best Value plan">Best Value</div>
+
+            <div class="card-header">
+              <h2 class="plan-name">Team</h2>
+              <p class="plan-desc">For organizations needing scale, control, and security.</p>
+            </div>
+
+            <div class="price-block">
+              <div class="price-row">
+                <span class="currency">$</span>
+                <span class="price-amount" data-monthly="79" data-yearly="63">79</span>
+                <span class="price-period">/mo</span>
+              </div>
+              <p class="billing-note">Billed monthly</p>
+            </div>
+
+            <button type="button" class="cta-btn cta-secondary" data-plan="Team">
+              Contact Sales
+            </button>
+
+            <ul class="feature-list">
+              <li><span class="check" aria-hidden="true"></span>Everything in Pro, plus SSO</li>
+              <li><span class="check" aria-hidden="true"></span>1 TB shared cloud storage</li>
+              <li><span class="check" aria-hidden="true"></span>Audit logs &amp; compliance tools</li>
+              <li><span class="check" aria-hidden="true"></span>Dedicated account manager</li>
+              <li><span class="check" aria-hidden="true"></span>99.99% uptime SLA guarantee</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="guarantee-note">
+          All plans include a 14-day free trial. No credit card required.
+        </p>
+      </div>
+    </section>
+
+    <!-- Feature Comparison Section -->
+    <section class="compare-section" id="compare">
+      <div class="container">
+        <header class="section-header compact">
+          <h2>Compare plan features</h2>
+          <p class="subtitle">A quick side-by-side breakdown of what is included in each tier.</p>
+        </header>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Starter</th>
+                <th class="col-featured">Pro</th>
+                <th>Team</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Active projects</td>
+                <td>3</td>
+                <td class="col-featured">Unlimited</td>
+                <td>Unlimited</td>
+              </tr>
+              <tr>
+                <td>Cloud storage</td>
+                <td>10 GB</td>
+                <td class="col-featured">100 GB</td>
+                <td>1 TB</td>
+              </tr>
+              <tr>
+                <td>Analytics &amp; CSV exports</td>
+                <td>Basic</td>
+                <td class="col-featured">✓</td>
+                <td>✓</td>
+              </tr>
+              <tr>
+                <td>Custom domains</td>
+                <td>—</td>
+                <td class="col-featured">✓</td>
+                <td>✓</td>
+              </tr>
+              <tr>
+                <td>Single Sign-On (SSO)</td>
+                <td>—</td>
+                <td class="col-featured">—</td>
+                <td>✓</td>
+              </tr>
+              <tr>
+                <td>Dedicated support &amp; SLA</td>
+                <td>Community</td>
+                <td class="col-featured">Priority chat</td>
+                <td>99.99% SLA</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+      <div class="container faq-container">
+        <header class="section-header compact">
+          <h2>Frequently asked questions</h2>
+          <p class="subtitle">Everything you need to know about billing and plans.</p>
+        </header>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I switch between Monthly and Yearly billing anytime?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. You can switch your billing cycle anytime from your account settings, and any unused balance is automatically prorated.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Is there really a 14-day free trial?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Absolutely. Start any plan with full access for 14 days without entering a credit card. You only pay if you choose to continue.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>What happens if I downgrade my plan?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Your projects remain safe. Features exclusive to higher tiers will simply pause at the end of your current billing period.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Do you offer discounts for students or nonprofits?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes! Verified students and registered nonprofits receive an extra 30% off on top of yearly savings.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 CloudFlow. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#pricing">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Interactive Plan Signup Modal -->
+  <div class="modal-backdrop" id="plan-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">×</button>
+      <span class="eyebrow">Selected Plan</span>
+      <h3 id="modal-title">Start your Pro trial</h3>
+      <p class="modal-summary" id="modal-summary">$39/mo · Billed monthly</p>
+
+      <form id="signup-form" class="signup-form">
+        <label for="user-email">Work email</label>
+        <input
+          type="email"
+          id="user-email"
+          placeholder="you@example.com"
+          required
+        />
+        <button type="submit" class="cta-btn cta-primary">Continue</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Notification Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
